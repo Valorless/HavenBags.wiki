@@ -1,3 +1,6 @@
+## A new wiki has finally been created https://valorless.gitbook.io/havenbags !
+<br>
+
 Welcome to the HavenBags wiki!<br>
 <br>
 
